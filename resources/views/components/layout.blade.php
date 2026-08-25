@@ -7,8 +7,12 @@
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
 </head>
 <body>
+    @include('partials.nav')
+
     <main class="container">
         {{ $slot }}
     </main>
+
+    @include('partials.footer')
 </body>
 </html>
