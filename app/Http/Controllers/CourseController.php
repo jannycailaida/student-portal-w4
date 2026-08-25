@@ -40,4 +40,29 @@ class CourseController extends Controller
             'title' => $courses[$code],
         ]);
     }
+
+    public function create()
+    {
+        return view('courses.create');
+    }
+
+    public function store(Request $request)
+    {
+        return 'store() — coming in Week 8';
+    }
+
+    public function edit(string $code)
+    {
+        return 'edit() — coming in Week 8';
+    }
+
+    public function update(Request $request, string $code)
+    {
+        return 'update() — coming in Week 8';
+    }
+
+    public function destroy(string $code)
+    {
+        return 'destroy() — coming in Week 8';
+    }
 }
