@@ -23,7 +23,7 @@ class CourseController extends Controller
             });
         }
 
-        return view('courses', compact('courses', 'search'));
+        return view('courses.index', compact('courses', 'search'));
     }
 
     public function show(string $code)
