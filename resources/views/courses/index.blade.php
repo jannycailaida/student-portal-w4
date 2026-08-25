@@ -3,6 +3,8 @@
 
     <a href="{{ route('courses.index') }}">All Courses</a>
 
+    <x-alert type="success" message="Courses loaded successfully!" />
+
     @isset($search)
         @if($search !== '')
             <p>Results for "{{ $search }}"</p>
