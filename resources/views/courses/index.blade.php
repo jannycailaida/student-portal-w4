@@ -9,11 +9,9 @@
         @endif
     @endisset
 
-    <ul>
     @forelse ($courses as $course)
-        <li><a href="{{ route('courses.show', $course['code']) }}">{{ $course['code'] }}</a> — {{ $course['title'] }}</li>
+        <x-course-card :code="$course['code']" :title="$course['title']" :units="$course['units']" />
     @empty
-        <li>No courses available.</li>
+        <p>No courses available.</p>
     @endforelse
-    </ul>
 </x-layout>
