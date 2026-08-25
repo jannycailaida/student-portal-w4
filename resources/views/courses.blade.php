@@ -1,5 +1,7 @@
 <h1>Courses</h1>
 
+<a href="{{ route('courses.index') }}">All Courses</a>
+
 @isset($search)
     @if($search !== '')
         <p>Results for "{{ $search }}"</p>
@@ -8,6 +10,6 @@
 
 <ul>
 @foreach ($courses as $course)
-    <li>{{ $course['code'] }} — {{ $course['title'] }}</li>
+    <li><a href="{{ route('courses.show', $course['code']) }}">{{ $course['code'] }}</a> — {{ $course['title'] }}</li>
 @endforeach
 </ul>
